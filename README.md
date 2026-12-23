@@ -135,7 +135,7 @@ Nota de compatibilidade: o projeto fixa `av<19`. O PyAV 19 removeu o parâmetro 
 
 - [Whisper](https://github.com/openai/whisper), da OpenAI, modelo de transcrição.
 - [faster-whisper](https://github.com/SYSTRAN/faster-whisper), implementação rápida com CTranslate2.
-- Ícone das notificações: [Speech to text](https://www.flaticon.com/free-icon/speech-to-text_17692363), do Flaticon. Uso gratuito com atribuição; credite o autor indicado na página do ícone ao redistribuir o projeto.
+- <a href="https://www.flaticon.com/free-icons/robot" title="robot icons">Robot icons created by Muhammad_Usman - Flaticon</a>
 
 ## Licença
 
