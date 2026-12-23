@@ -32,8 +32,7 @@ def transcribe_audio(
     if device not in get_enum_values(DeviceType):
         raise ValueError("Invalid device. Choose 'cpu' or 'cuda'.")
 
-    sizes = get_enum_values(ModelSize)
-    if model_size not in sizes:
+    if model_size not in get_enum_values(ModelSize):
         raise ValueError(
             "Invalid model size. Choose from 'tiny', 'base', 'small', 'medium', 'large-v3', or 'large-v3-turbo'."
         )
