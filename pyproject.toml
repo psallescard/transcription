@@ -1,0 +1,21 @@
+[project]
+name = "transcription"
+version = "0.1.0"
+description = "A module for transcribing audio files using the faster-whisper library."
+readme = "README.md"
+authors = [
+    { name = "psallescard", email = "pesalcardoso@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "av<19",
+    "faster-whisper>=1.2.1",
+    "winotify>=1.1.0",
+]
+
+[project.scripts]
+transcribe = "transcription.cli:main"
+
+[build-system]
+requires = ["uv_build>=0.13.17,<0.14.0"]
+build-backend = "uv_build"
